@@ -1,0 +1,161 @@
+html{
+	min-width: 800px;
+	background-color: #f8f8f8
+}
+
+nav{
+	width: 100%;
+	background-color:#000;
+	text-align: center;
+}
+
+nav ul li{
+	display: inline;
+	margin: 60px;
+}
+
+nav a{
+	color: #fff;
+	font-size: 1.6em;
+	text-decoration: none;
+}
+
+nav a:hover{
+	color: #e7e7e7;
+}
+
+#Name{
+	width: 100%;
+	text-align: center;
+	font-size: 6em;
+}
+
+#Content{
+	overflow: hidden;
+	width: 100%;
+	margin-top: 50px;
+}
+
+#C_Wrapper{
+	width: 90%;
+	margin-left:5%;
+	margin-top: 120px;
+}
+
+#Text{
+	float: left;
+	width: 65%;
+}
+
+#Text p{
+	width: 30em;
+	margin-left: 30%;
+	font-size:1.3em;
+	font-family: monospace;
+	overflow: hidden;
+}
+
+#Photo{
+	float: left;
+	background-image:url("images/akimworm.jpeg");
+	width: 250px;
+	height: 250px;
+	background-size: cover;
+}
+
+#Knobs{
+	width:100%;
+	text-align: center;
+	font-size: 3em;
+	font-weight: bold;
+}
+
+#Knobs a{
+	text-decoration: none;
+	color: #000;
+}
+
+#Carousel li {
+	filter:gray;-webkit-filter:grayscale(100%);
+	width:33%;
+	padding:0;
+	margin:0;
+}
+
+#Carousel iframe{
+	width:94%;
+	margin-left:3%;
+	height:200px;
+}
+
+/* PROJECTS */
+#Content_Projects{
+	display: none;
+}
+article a{
+	color:#272727;
+}
+
+article a:hover{
+	color:#723a3a;
+}
+
+article{
+	position: relative;
+	background-color: #ebebeb;
+	border:1px solid #dddddd;
+	overflow: hidden;
+	height:200px;
+	padding:0;
+	margin:0;
+	margin-bottom:20px;
+	font-family: monospace;
+}
+
+article p{
+	position: absolute;
+	left: 5%;
+	width:50%;
+}
+
+.head{
+	font-size: 3em;
+}
+
+article img{
+	position: absolute;
+	width: 25%;
+	min-height:100%;
+	right: 10%;
+	filter:gray;-webkit-filter:grayscale(100%);
+}
+
+/* contact */
+#Content_Contact{
+	position: relative;
+	display: none;
+	margin-top:50px;
+}
+#Content_Contact p{
+	position: absolute;
+	font-family: monospace;
+	width: 30%;
+	left: 30%;
+	font-size:1.6em;
+}
+#Content_Contact a{
+	color:#404040;
+}
+#Content_Contact a:hover{
+	color:#707070;
+}
+#footer{
+	width:100%;
+	margin-top: 30px;
+	text-align: center;
+	font-size: 0.8em;
+}
+
+#footer a{
+	color:#7a7a7a;
+}
