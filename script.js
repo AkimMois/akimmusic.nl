@@ -24,9 +24,9 @@ var Text = [
 			"Composer specialized",
 			"in electronic music,",
 			"self-made instruments,",
-			"other media and", 
-			"performance arts.",
-			"Singing, keytar, electric organs, snert."
+			"music theatre and", 
+			"performance art.",
+			"Singing, keytar, electric organs, casio."
 ];
 $("#Text_P").html("");
 
